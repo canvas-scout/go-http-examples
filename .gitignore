@@ -1,0 +1,9 @@
+# canvas-scout/go-http-examples
+*.db
+*.sqlite
+.vscode/
+.env.local
+.cache/
+Thumbs.db
+.pytest_cache/
+.DS_Store
